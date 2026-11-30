@@ -107,6 +107,17 @@ export const AyahDetailPage: React.FC<AyahDetailPageProps> = ({
             </p>
           </div>
 
+          {ayah.englishTranslationAlt && (
+            <div className="p-5 rounded-2xl bg-emerald-50/40 border border-emerald-200/70">
+              <span className="text-[11px] font-bold uppercase tracking-wider text-emerald-800 block mb-2">
+                Comparative English Translation — {ayah.altTranslatorName || 'Classical Translation'}
+              </span>
+              <p className="text-stone-800 text-sm sm:text-base leading-relaxed">
+                "{ayah.englishTranslationAlt}"
+              </p>
+            </div>
+          )}
+
           <div className="p-5 rounded-2xl bg-stone-50 border border-stone-200" dir="rtl">
             <span className="text-[11px] font-bold uppercase tracking-wider text-stone-500 block mb-2 font-urdu">
               اردو ترجمہ — مولانا فتح محمد جالندھری
@@ -115,17 +126,43 @@ export const AyahDetailPage: React.FC<AyahDetailPageProps> = ({
               "{ayah.urduTranslation}"
             </p>
           </div>
+
+          {ayah.urduTranslationAlt && (
+            <div className="p-5 rounded-2xl bg-emerald-50/40 border border-emerald-200/70" dir="rtl">
+              <span className="text-[11px] font-bold uppercase tracking-wider text-emerald-800 block mb-2 font-urdu">
+                دوسرا اردو ترجمہ — {ayah.altUrduTranslatorName || 'توضیح القرآن / تفہیم القرآن'}
+              </span>
+              <p className="font-urdu text-stone-800 text-base sm:text-lg leading-loose">
+                "{ayah.urduTranslationAlt}"
+              </p>
+            </div>
+          )}
         </div>
 
-        {/* 3. Tafsir & Scholarly Explanation (Separated from personal reflection) */}
-        {ayah.tafsirSummary && (
-          <div className="p-5 rounded-2xl bg-teal-50/60 border border-teal-200/80 text-xs sm:text-sm text-stone-800 space-y-1">
-            <span className="font-bold uppercase tracking-wider text-[11px] text-teal-900 block">
-              Classical Tafsir Commentary
-            </span>
-            <p className="leading-relaxed text-stone-700">
-              {ayah.tafsirSummary}
-            </p>
+        {/* 3. Tafsir, Context & Scholarly Explanation */}
+        {(ayah.tafsirSummary || ayah.contextNote) && (
+          <div className="space-y-4">
+            {ayah.contextNote && (
+              <div className="p-5 rounded-2xl bg-stone-50 border border-stone-200 text-xs sm:text-sm text-stone-800 space-y-1">
+                <span className="font-bold uppercase tracking-wider text-[11px] text-emerald-900 block">
+                  Revelation Context (Asbab al-Nuzul & Setting)
+                </span>
+                <p className="leading-relaxed text-stone-700">
+                  {ayah.contextNote}
+                </p>
+              </div>
+            )}
+
+            {ayah.tafsirSummary && (
+              <div className="p-5 rounded-2xl bg-teal-50/60 border border-teal-200/80 text-xs sm:text-sm text-stone-800 space-y-1">
+                <span className="font-bold uppercase tracking-wider text-[11px] text-teal-900 block">
+                  Classical Tafsir Commentary
+                </span>
+                <p className="leading-relaxed text-stone-700">
+                  {ayah.tafsirSummary}
+                </p>
+              </div>
+            )}
           </div>
         )}
 

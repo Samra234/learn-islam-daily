@@ -142,30 +142,47 @@ export const QuranPage: React.FC<QuranPageProps> = ({ onOpenTopic, onOpenAyah })
 
       {/* Featured Ayahs List */}
       <div className="bg-stone-50/80 rounded-3xl p-6 sm:p-10 border border-stone-200 space-y-6">
-        <div className="flex items-center justify-between border-b border-stone-200 pb-4">
+        <div className="flex flex-wrap items-center justify-between gap-2 border-b border-stone-200 pb-4">
           <div>
             <h2 className="font-cinzel text-xl sm:text-2xl font-bold text-stone-900">
-              Verified Qur'anic Ayahs
+              Verified Qur'anic Ayahs ({ayahs.length})
             </h2>
             <p className="text-xs text-stone-500 mt-1">
-              Every ayah is cited with authentic Surah and Ayah numbers, verified Sahih International translation, and Urdu translations.
+              Every ayah is cited with authentic Surah and Ayah numbers, multiple English translations (Sahih International, Yusuf Ali, Pickthall), Urdu translations, and classical Tafsir.
             </p>
           </div>
         </div>
 
         <div className="space-y-4">
-          {ayahs.map((ayah) => (
+          {ayahs
+            .filter(ayah => {
+              const q = searchQuery.toLowerCase().trim();
+              if (!q) return true;
+              return (
+                ayah.surah.toLowerCase().includes(q) ||
+                ayah.topic.toLowerCase().includes(q) ||
+                ayah.englishTranslation.toLowerCase().includes(q) ||
+                (ayah.englishTranslationAlt && ayah.englishTranslationAlt.toLowerCase().includes(q)) ||
+                ayah.urduTranslation.includes(searchQuery)
+              );
+            })
+            .map((ayah) => (
             <div
               key={ayah.id}
               className="bg-white rounded-xl p-5 border border-stone-200 hover:border-emerald-600/40 transition shadow-xs flex flex-col md:flex-row md:items-center justify-between gap-4"
             >
-              <div className="flex-1 space-y-2">
-                <div className="flex items-center space-x-2 text-xs">
+              <div className="flex-1 space-y-2.5">
+                <div className="flex flex-wrap items-center gap-2 text-xs">
                   <span className="font-bold text-emerald-900 bg-emerald-50 px-2 py-0.5 rounded">
                     Surah {ayah.surah} ({ayah.surahNumber}:{ayah.ayahNumber})
                   </span>
                   <span className="text-stone-400">•</span>
                   <span className="text-stone-600 font-medium">{ayah.topic}</span>
+                  {(ayah.englishTranslationAlt || ayah.tafsirSummary) && (
+                    <span className="text-[10px] font-semibold text-amber-800 bg-amber-50 px-2 py-0.5 rounded border border-amber-200/70">
+                      Multi-Translation & Tafsir
+                    </span>
+                  )}
                 </div>
 
                 <p className="font-arabic text-xl text-stone-900 text-right leading-loose" dir="rtl">
@@ -174,6 +191,10 @@ export const QuranPage: React.FC<QuranPageProps> = ({ onOpenTopic, onOpenAyah })
 
                 <p className="text-stone-700 text-xs sm:text-sm leading-relaxed">
                   "{ayah.englishTranslation}"
+                </p>
+
+                <p className="font-urdu text-stone-600 text-sm text-right leading-loose" dir="rtl">
+                  "{ayah.urduTranslation}"
                 </p>
               </div>
 

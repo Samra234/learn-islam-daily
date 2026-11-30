@@ -12,19 +12,21 @@ import {
   QuoteItem,
   ReminderItem,
   ArticleItem,
+  StoryItem,
   INITIAL_AYAHS,
   INITIAL_HADITHS,
   INITIAL_DUAS,
   INITIAL_QUOTES,
   INITIAL_REMINDERS,
-  INITIAL_ARTICLES
+  INITIAL_ARTICLES,
+  INITIAL_STORIES
 } from '../data/islamicData';
 
 export interface BookmarkRecord {
   id: string;
   userId?: string;
   contentId: string;
-  contentType: 'ayah' | 'hadith' | 'dua' | 'quote' | 'reminder' | 'article';
+  contentType: 'ayah' | 'hadith' | 'dua' | 'quote' | 'reminder' | 'article' | 'story';
   title: string;
   reference: string;
   savedAt: string;
@@ -56,13 +58,14 @@ interface AppContextType {
   quotes: QuoteItem[];
   reminders: ReminderItem[];
   articles: ArticleItem[];
+  stories: StoryItem[];
   
   // Bookmarks (saved locally on device)
   bookmarks: BookmarkRecord[];
   isBookmarked: (contentId: string) => boolean;
   toggleBookmark: (item: {
     contentId: string;
-    contentType: 'ayah' | 'hadith' | 'dua' | 'quote' | 'reminder' | 'article';
+    contentType: 'ayah' | 'hadith' | 'dua' | 'quote' | 'reminder' | 'article' | 'story';
     title: string;
     reference: string;
   }) => void;
@@ -91,6 +94,7 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
   const [quotes, setQuotes] = useState<QuoteItem[]>(INITIAL_QUOTES);
   const [reminders, setReminders] = useState<ReminderItem[]>(INITIAL_REMINDERS);
   const [articles, setArticles] = useState<ArticleItem[]>(INITIAL_ARTICLES);
+  const [stories] = useState<StoryItem[]>(INITIAL_STORIES);
 
   const [bookmarks, setBookmarks] = useState<BookmarkRecord[]>(() => {
     try {
@@ -172,7 +176,7 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
 
   const toggleBookmark = (item: {
     contentId: string;
-    contentType: 'ayah' | 'hadith' | 'dua' | 'quote' | 'reminder' | 'article';
+    contentType: 'ayah' | 'hadith' | 'dua' | 'quote' | 'reminder' | 'article' | 'story';
     title: string;
     reference: string;
   }) => {
@@ -330,6 +334,7 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
         quotes,
         reminders,
         articles,
+        stories,
         bookmarks,
         isBookmarked,
         toggleBookmark,

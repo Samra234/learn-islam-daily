@@ -6,10 +6,15 @@ export interface AyahItem {
   arabic: string;
   transliteration?: string;
   englishTranslation: string;
+  englishTranslationAlt?: string;
+  altTranslatorName?: string;
   urduTranslation: string;
+  urduTranslationAlt?: string;
+  altUrduTranslatorName?: string;
   topic: string;
   reflection: string;
   tafsirSummary?: string;
+  contextNote?: string;
   source: string;
   published: boolean;
   featured?: boolean;
@@ -25,6 +30,7 @@ export interface HadithItem {
   grading: 'Sahih' | 'Hasan' | 'Hasan Sahih' | 'Verified';
   narrator?: string;
   topic: string;
+  reflection?: string;
   source: string;
   published: boolean;
   featured?: boolean;
@@ -70,11 +76,15 @@ export interface ReminderItem {
 export interface ArticleItem {
   id: string;
   title: string;
+  titleUrdu?: string;
   slug: string;
   summary: string;
+  excerptUrdu?: string;
   category: string;
   readTime: string;
+  author?: string;
   content: string;
+  keyTakeaways?: string[];
   references: string[];
   published: boolean;
   createdAt: string;
@@ -227,25 +237,29 @@ export const TOPIC_CATEGORIES: TopicCategory[] = [
   }
 ];
 
-import { VERIFIED_30_AYAHS, VERIFIED_45_AYAHS } from './ayahsData';
-import { VERIFIED_30_HADITHS, VERIFIED_45_HADITHS } from './hadithsData';
+import { VERIFIED_30_AYAHS, VERIFIED_45_AYAHS, VERIFIED_65_AYAHS } from './ayahsData';
+import { VERIFIED_30_HADITHS, VERIFIED_45_HADITHS, VERIFIED_55_HADITHS } from './hadithsData';
 import { VERIFIED_30_QUOTES } from './quotesData';
-import { VERIFIED_15_ARTICLES, VERIFIED_20_ARTICLES } from './articlesData';
+import { VERIFIED_15_ARTICLES, VERIFIED_20_ARTICLES, VERIFIED_30_ARTICLES } from './articlesData';
 import { VERIFIED_30_DUAS } from './duasData';
 import { VERIFIED_25_REMINDERS } from './remindersData';
+import { StoryItem, VERIFIED_15_STORIES } from './storiesData';
 
-export { VERIFIED_30_AYAHS, VERIFIED_45_AYAHS } from './ayahsData';
-export { VERIFIED_30_HADITHS, VERIFIED_45_HADITHS } from './hadithsData';
+export { VERIFIED_30_AYAHS, VERIFIED_45_AYAHS, VERIFIED_65_AYAHS } from './ayahsData';
+export { VERIFIED_30_HADITHS, VERIFIED_45_HADITHS, VERIFIED_55_HADITHS } from './hadithsData';
 export { VERIFIED_30_QUOTES } from './quotesData';
-export { VERIFIED_15_ARTICLES, VERIFIED_20_ARTICLES } from './articlesData';
+export { VERIFIED_15_ARTICLES, VERIFIED_20_ARTICLES, VERIFIED_30_ARTICLES } from './articlesData';
 export { VERIFIED_30_DUAS } from './duasData';
 export { VERIFIED_25_REMINDERS } from './remindersData';
+export type { StoryItem } from './storiesData';
+export { VERIFIED_15_STORIES } from './storiesData';
 
-export const INITIAL_AYAHS: AyahItem[] = VERIFIED_45_AYAHS;
-export const INITIAL_HADITHS: HadithItem[] = VERIFIED_45_HADITHS as unknown as HadithItem[];
+export const INITIAL_AYAHS: AyahItem[] = VERIFIED_65_AYAHS;
+export const INITIAL_HADITHS: HadithItem[] = VERIFIED_55_HADITHS as unknown as HadithItem[];
 export const INITIAL_DUAS: DuaItem[] = VERIFIED_30_DUAS;
 export const INITIAL_REMINDERS: ReminderItem[] = VERIFIED_25_REMINDERS;
-export const INITIAL_ARTICLES: ArticleItem[] = VERIFIED_20_ARTICLES as unknown as ArticleItem[];
+export const INITIAL_ARTICLES: ArticleItem[] = VERIFIED_30_ARTICLES as unknown as ArticleItem[];
+export const INITIAL_STORIES: StoryItem[] = VERIFIED_15_STORIES;
 
 const OLD_UNUSED_ITEMS: any[] = [
   {

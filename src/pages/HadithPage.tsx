@@ -146,6 +146,15 @@ export const HadithPage: React.FC = () => {
               </div>
             </div>
 
+            {item.reflection && (
+              <div className="p-4 rounded-xl bg-amber-50/60 border border-amber-200/70 text-xs sm:text-sm text-stone-700">
+                <span className="font-bold uppercase tracking-wider text-[10px] text-amber-900 block mb-1">
+                  Practical Reflection & Guidance
+                </span>
+                <p className="leading-relaxed">{item.reflection}</p>
+              </div>
+            )}
+
             {/* Footer controls */}
             <div className="flex flex-wrap items-center justify-between gap-3 pt-4 border-t border-stone-100 text-xs">
               <span className="text-stone-500 font-medium">

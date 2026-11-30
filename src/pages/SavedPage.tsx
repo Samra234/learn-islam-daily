@@ -9,7 +9,7 @@ interface SavedPageProps {
 }
 
 export const SavedPage: React.FC<SavedPageProps> = ({ onNavigate, onOpenAyah, onOpenArticle }) => {
-  const { bookmarks, toggleBookmark, readingHistory, ayahs, articles } = useApp();
+  const { bookmarks, toggleBookmark, readingHistory, ayahs, articles, stories } = useApp();
   const [selectedFilter, setSelectedFilter] = useState<string>('all');
 
   const filteredBookmarks = bookmarks.filter(b => {
@@ -30,6 +30,13 @@ export const SavedPage: React.FC<SavedPageProps> = ({ onNavigate, onOpenAyah, on
         onOpenArticle(art.slug);
         return;
       }
+    } else if (contentType === 'story') {
+      const story = stories.find(s => s.id === contentId);
+      if (story) {
+        onNavigate(`story-${story.slug}`);
+        return;
+      }
+      onNavigate('stories');
     } else if (contentType === 'hadith') {
       onNavigate('hadith');
     } else if (contentType === 'dua') {
@@ -85,12 +92,12 @@ export const SavedPage: React.FC<SavedPageProps> = ({ onNavigate, onOpenAyah, on
           </div>
 
           {/* Filter tabs */}
-          <div className="flex items-center space-x-1 text-xs">
-            {['all', 'ayah', 'hadith', 'dua', 'quote', 'reminder'].map(f => (
+          <div className="flex items-center space-x-1 overflow-x-auto text-xs">
+            {['all', 'ayah', 'hadith', 'dua', 'story', 'article', 'quote', 'reminder'].map(f => (
               <button
                 key={f}
                 onClick={() => setSelectedFilter(f)}
-                className={`px-3 py-1 rounded-full capitalize transition ${
+                className={`px-3 py-1 rounded-full capitalize transition whitespace-nowrap ${
                   selectedFilter === f
                     ? 'bg-emerald-800 text-white font-medium'
                     : 'bg-stone-100 text-stone-600 hover:bg-stone-200'

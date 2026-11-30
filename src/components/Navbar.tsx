@@ -23,12 +23,13 @@ export const Navbar: React.FC<NavbarProps> = ({ currentRoute, onNavigate, onOpen
   const navLinks = [
     { label: language === 'ur' ? 'صفحۂ اول' : 'Home', route: 'home' },
     { label: language === 'ur' ? 'قرآنی آیات' : "Qur'an Ayahs", route: 'quran' },
-    { label: language === 'ur' ? 'موضوعات' : 'Topics', route: 'topics' },
     { label: language === 'ur' ? 'احادیث' : 'Hadith', route: 'hadith' },
     { label: language === 'ur' ? 'دعائیں' : 'Duas', route: 'duas' },
-    { label: language === 'ur' ? 'اقوالِ حکمت' : 'Islamic Quotes', route: 'quotes' },
-    { label: language === 'ur' ? 'حوصلہ افزائی' : 'Motivation', route: 'motivation' },
+    { label: language === 'ur' ? 'اسلامی واقعات' : 'Stories', route: 'stories' },
     { label: language === 'ur' ? 'مضامین' : 'Articles', route: 'articles' },
+    { label: language === 'ur' ? 'اقوالِ حکمت' : 'Quotes', route: 'quotes' },
+    { label: language === 'ur' ? 'حوصلہ افزائی' : 'Motivation', route: 'motivation' },
+    { label: language === 'ur' ? 'موضوعات' : 'Topics', route: 'topics' },
     { label: language === 'ur' ? 'ہمارے بارے میں' : 'About', route: 'about' },
     { label: language === 'ur' ? 'رابطہ' : 'Contact', route: 'contact' },
   ];
@@ -103,8 +104,10 @@ export const Navbar: React.FC<NavbarProps> = ({ currentRoute, onNavigate, onOpen
               <button
                 key={link.route}
                 onClick={() => handleNav(link.route)}
-                className={`px-3 py-2 rounded-lg transition-colors ${
-                  currentRoute === link.route
+                className={`px-2.5 py-2 rounded-lg transition-colors whitespace-nowrap ${
+                  currentRoute === link.route ||
+                  (link.route === 'stories' && currentRoute.startsWith('story-')) ||
+                  (link.route === 'articles' && currentRoute.startsWith('article-'))
                     ? 'text-emerald-800 bg-emerald-50/90 font-semibold'
                     : 'hover:text-emerald-700 hover:bg-stone-50'
                 }`}

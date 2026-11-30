@@ -11,20 +11,16 @@ export const ArticlesPage: React.FC<ArticlesPageProps> = ({ onOpenArticle }) => 
   const [selectedCategory, setSelectedCategory] = useState<string>('all');
   const [searchQuery, setSearchQuery] = useState('');
 
-  const categories = [
-    'all',
-    'Faith & Tawakkul',
-    'Salah & Worship',
-    'Qur\'an Reflections',
-    'Character',
-    'Patience'
-  ];
+  const categories = ['all', ...Array.from(new Set(articles.map(a => a.category)))];
 
   const filtered = articles.filter(art => {
     const matchesCat = selectedCategory === 'all' || art.category === selectedCategory;
-    const matchesQuery = !searchQuery ||
-      art.title.toLowerCase().includes(searchQuery.toLowerCase()) ||
-      art.summary.toLowerCase().includes(searchQuery.toLowerCase());
+    const q = searchQuery.toLowerCase().trim();
+    const matchesQuery = !q ||
+      art.title.toLowerCase().includes(q) ||
+      art.summary.toLowerCase().includes(q) ||
+      (art.titleUrdu && art.titleUrdu.includes(searchQuery)) ||
+      art.category.toLowerCase().includes(q);
     return matchesCat && matchesQuery;
   });
 
@@ -33,7 +29,7 @@ export const ArticlesPage: React.FC<ArticlesPageProps> = ({ onOpenArticle }) => 
       {/* Header */}
       <div className="text-center max-w-3xl mx-auto space-y-4">
         <span className="text-xs uppercase font-bold tracking-widest text-emerald-800 bg-emerald-50 px-3 py-1 rounded-full border border-emerald-200">
-          Islamic Educational Blog
+          Islamic Educational Blog ({articles.length} Articles)
         </span>
         <h1 className="font-cinzel text-3xl sm:text-4xl md:text-5xl font-bold text-stone-900">
           {language === 'ur' ? 'علمی و تربیتی مضامین' : 'Articles & Reflections'}
@@ -103,16 +99,16 @@ export const ArticlesPage: React.FC<ArticlesPageProps> = ({ onOpenArticle }) => 
               </div>
 
               <h2 className="font-bold text-stone-900 text-xl group-hover:text-emerald-900 transition leading-snug">
-                {art.title}
+                {language === 'ur' && art.titleUrdu ? art.titleUrdu : art.title}
               </h2>
 
               <p className="text-stone-600 text-xs sm:text-sm mt-3 leading-relaxed line-clamp-3">
-                {art.summary}
+                {language === 'ur' && art.excerptUrdu ? art.excerptUrdu : art.summary}
               </p>
             </div>
 
             <div className="pt-6 mt-6 border-t border-stone-100 flex items-center justify-between text-xs font-semibold text-emerald-800 group-hover:text-emerald-700">
-              <span>Read Full Article</span>
+              <span>{language === 'ur' ? 'مکمل مضمون پڑھیں' : 'Read Full Article'}</span>
               <ChevronRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
             </div>
           </div>

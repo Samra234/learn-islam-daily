@@ -9,7 +9,7 @@ interface SearchModalProps {
 }
 
 export const SearchModal: React.FC<SearchModalProps> = ({ isOpen, onClose, onSelectResult }) => {
-  const { ayahs, hadiths, duas, quotes, reminders, articles } = useApp();
+  const { ayahs, hadiths, duas, quotes, reminders, articles, stories } = useApp();
   const [searchTerm, setSearchTerm] = useState('');
   const [selectedType, setSelectedType] = useState<string>('all');
   const [selectedTopic, setSelectedTopic] = useState<string>('all');
@@ -19,9 +19,10 @@ export const SearchModal: React.FC<SearchModalProps> = ({ isOpen, onClose, onSel
     { id: 'quran', label: "Qur'an Ayahs" },
     { id: 'hadith', label: 'Hadith' },
     { id: 'dua', label: 'Duas' },
+    { id: 'story', label: 'Stories' },
+    { id: 'article', label: 'Articles' },
     { id: 'quote', label: 'Quotes' },
     { id: 'reminder', label: 'Reminders' },
-    { id: 'article', label: 'Articles' },
   ];
 
   const topicsList = [
@@ -47,7 +48,7 @@ export const SearchModal: React.FC<SearchModalProps> = ({ isOpen, onClose, onSel
       title: string;
       subtitle: string;
       arabic?: string;
-      type: 'quran' | 'hadith' | 'dua' | 'quote' | 'reminder' | 'article';
+      type: 'quran' | 'hadith' | 'dua' | 'quote' | 'reminder' | 'article' | 'story';
       route: string;
       topic: string;
     }> = [];
@@ -213,8 +214,37 @@ export const SearchModal: React.FC<SearchModalProps> = ({ isOpen, onClose, onSel
       });
     }
 
+    // Stories
+    if (selectedType === 'all' || selectedType === 'story') {
+      stories.forEach((s) => {
+        const matchesQuery =
+          !q ||
+          s.title.toLowerCase().includes(q) ||
+          s.summary.toLowerCase().includes(q) ||
+          s.figure.toLowerCase().includes(q) ||
+          s.category.toLowerCase().includes(q) ||
+          s.titleUrdu.includes(searchTerm);
+
+        const matchesTopic =
+          selectedTopic === 'all' ||
+          s.category.toLowerCase().includes(selectedTopic.toLowerCase()) ||
+          s.summary.toLowerCase().includes(selectedTopic.toLowerCase());
+
+        if (matchesQuery && matchesTopic) {
+          results.push({
+            id: s.id,
+            title: s.title,
+            subtitle: s.summary,
+            type: 'story',
+            route: `story-${s.slug}`,
+            topic: s.category
+          });
+        }
+      });
+    }
+
     return results;
-  }, [searchTerm, selectedType, selectedTopic, ayahs, hadiths, duas, quotes, reminders, articles]);
+  }, [searchTerm, selectedType, selectedTopic, ayahs, hadiths, duas, quotes, reminders, articles, stories]);
 
   if (!isOpen) return null;
 

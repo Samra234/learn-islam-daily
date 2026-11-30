@@ -40,17 +40,23 @@ export const StaticPages: React.FC<StaticPageProps> = ({ page }) => {
           </p>
 
           <h3 className="font-cinzel text-lg font-bold text-stone-900 pt-4 border-t border-stone-100">
-            Our Strict Content Verification Standards
+            Our Five Educational Content Pillars
           </h3>
           <ul className="list-disc list-inside space-y-2 text-stone-600 text-xs sm:text-sm pl-2">
             <li>
-              <strong>Verified Qur'anic Ayahs:</strong> Never translated or altered arbitrarily. Every verse references its exact Surah name, Surah number, and Ayah number with Sahih International and classic Urdu translations.
+              <strong>Verified Qur'anic Ayahs & Multi-Translations:</strong> Never altered or fabricated. Every verse includes exact Surah and Ayah citations, comparative English translations (Sahih International, Abdullah Yusuf Ali, Marmaduke Pickthall), classic Urdu translations (Maulana Fateh Muhammad Jalandhri, Taqi Usmani, Maulana Maududi), revelation context, and Classical Tafsir summaries.
             </li>
             <li>
-              <strong>Authentic Hadiths:</strong> Clearly cited from canonical compilations (Sahih al-Bukhari, Sahih Muslim, Jami' at-Tirmidhi, etc.) with recorded hadith numbers and authentic scholar gradings.
+              <strong>Authentic Prophetic Hadiths:</strong> Cited from canonical compilations (Sahih al-Bukhari, Sahih Muslim, Jami' at-Tirmidhi, Sunan Abi Dawud, Sunan an-Nasa'i) with hadith numbers, scholar gradings, Urdu translations, and practical guidance.
             </li>
             <li>
-              <strong>Distinct Classification:</strong> We maintain uncompromising boundaries between pure scripture (Qur'an), Prophetic narrations (Hadith), classical tafsir, and original inspirational reflections.
+              <strong>Islamic Stories & Prophetic Biographies:</strong> Long-form, thoughtfully structured accounts of the Prophets, the Noble Companions (Sahabah), Qur'anic parables, and authentic Hadith narratives with moral lessons in both English and Urdu.
+            </li>
+            <li>
+              <strong>Educational Articles & Masnoon Duas:</strong> Original, in-depth essays connecting classical Islamic ethics to daily mental peace, worship, family care, and character refinement alongside verified supplications from Hisn al-Muslim.
+            </li>
+            <li>
+              <strong>Distinct Classification:</strong> We maintain clear scholarly boundaries separating pure scripture (Qur'an), verified narrations (Hadith), classical exegesis (Tafsir), and contemporary moral reflection (Tadabbur).
             </li>
           </ul>
         </div>
@@ -150,17 +156,41 @@ export const StaticPages: React.FC<StaticPageProps> = ({ page }) => {
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-12 space-y-6">
         <h1 className="font-cinzel text-3xl font-bold text-stone-900">Privacy Policy</h1>
         <div className="bg-white rounded-3xl p-6 sm:p-10 border border-stone-200 shadow-sm space-y-4 text-stone-700 text-xs sm:text-sm leading-relaxed">
-          <p><strong>Last Updated: September 2026</strong></p>
+          <p><strong>Last Updated: November 2026</strong></p>
           <p>
-            At Learn Islam Daily, we consider the privacy of our visitors of paramount importance. This Privacy Policy document outlines the types of personal information that is received and collected by Learn Islam Daily and how it is used.
+            At <strong>Learn Islam Daily</strong> (accessible from <span className="font-medium">https://learnislamdaily.netlify.app</span>), one of our main priorities is the privacy of our visitors. This Privacy Policy document outlines the types of information that may be collected or recorded by Learn Islam Daily and how we use it.
           </p>
-          <h2 className="font-bold text-stone-900 text-base pt-2">Personal Data & Authentication</h2>
+
+          <h2 className="font-bold text-stone-900 text-base pt-2">No Account Registration Required</h2>
           <p>
-            If you create an optional account to synchronize your bookmarked ayahs and duas across devices, authentication is handled securely through Firebase Authentication. We collect only your email address and display name. We never sell, rent, or trade your personal information.
+            Learn Islam Daily is completely open to read and study without creating user accounts, passwords, or logins. We do not collect or store personal user account profiles, and we never sell, rent, or trade visitor information to third parties.
           </p>
-          <h2 className="font-bold text-stone-900 text-base pt-2">Local Storage</h2>
+
+          <h2 className="font-bold text-stone-900 text-base pt-2">Browser Local Storage (Bookmarks & Language Preferences)</h2>
           <p>
-            If you browse without signing in, your bookmarked reminders and reading history are saved locally within your browser's private localStorage.
+            Your saved bookmarks (Qur'an Ayahs, Hadiths, Duas, Stories, and Articles), language preference (English or Urdu), and local reading history are stored strictly inside your own web browser's private <code>localStorage</code>. This information remains on your device and can be cleared anytime via your browser settings.
+          </p>
+
+          <h2 className="font-bold text-stone-900 text-base pt-2">Google AdSense & Third-Party Advertising Cookies</h2>
+          <p>
+            We use Google AdSense to help keep Learn Islam Daily free and accessible worldwide. Google, as a third-party vendor, uses cookies (including the DoubleClick DART cookie) to serve ads based on a visitor's prior visits to our website or other websites on the internet.
+          </p>
+          <p>
+            Users may opt out of personalized advertising by visiting{' '}
+            <a
+              href="https://adssettings.google.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-emerald-800 underline font-medium"
+            >
+              Google Ads Settings
+            </a>{' '}
+            or learn more about how Google manages data in its advertising products by reviewing Google's Privacy &amp; Terms. Third-party ad servers or ad networks may also use technologies like cookies or web beacons to measure advertising effectiveness; Learn Islam Daily has no direct control over cookies placed by third-party advertisers.
+          </p>
+
+          <h2 className="font-bold text-stone-900 text-base pt-2">Contact Information Inquiries</h2>
+          <p>
+            If you voluntarily submit editorial feedback through our Contact page, any name or email entered is used solely to review and respond to your inquiry. If you have questions about this Privacy Policy, please reach out via our Contact page.
           </p>
         </div>
       </div>

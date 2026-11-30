@@ -32,7 +32,7 @@ interface HomePageProps {
 }
 
 export const HomePage: React.FC<HomePageProps> = ({ onNavigate, onOpenAyah, onOpenTopic }) => {
-  const { ayahs, hadiths, duas, quotes, reminders, articles, isBookmarked, toggleBookmark, language } = useApp();
+  const { ayahs, hadiths, duas, quotes, reminders, articles, stories, isBookmarked, toggleBookmark, language } = useApp();
 
   const [shareModalState, setShareModalState] = useState<{
     isOpen: boolean;
@@ -190,6 +190,14 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate, onOpenAyah, onOp
               <p className="text-stone-800 text-sm sm:text-base leading-relaxed">
                 "{ayahOfDay.englishTranslation}"
               </p>
+              {ayahOfDay.englishTranslationAlt && (
+                <p className="text-stone-600 text-xs sm:text-sm leading-relaxed mt-3 pt-3 border-t border-stone-200/70">
+                  <span className="font-semibold text-emerald-800 block text-[10px] uppercase tracking-wider mb-0.5">
+                    {ayahOfDay.altTranslatorName || 'Comparative Translation'}
+                  </span>
+                  "{ayahOfDay.englishTranslationAlt}"
+                </p>
+              )}
             </div>
 
             <div className="p-4 rounded-xl bg-stone-50 border border-stone-100" dir="rtl">
@@ -199,8 +207,24 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate, onOpenAyah, onOp
               <p className="font-urdu text-stone-800 text-base sm:text-lg leading-loose">
                 "{ayahOfDay.urduTranslation}"
               </p>
+              {ayahOfDay.urduTranslationAlt && (
+                <p className="font-urdu text-stone-600 text-sm sm:text-base leading-loose mt-3 pt-3 border-t border-stone-200/70">
+                  "{ayahOfDay.urduTranslationAlt}"
+                </p>
+              )}
             </div>
           </div>
+
+          {ayahOfDay.tafsirSummary && (
+            <div className="bg-teal-50/70 border border-teal-200/80 rounded-xl p-4 text-xs text-teal-950 space-y-1 mb-4">
+              <span className="font-bold uppercase tracking-wider text-[10px] text-teal-900 block">
+                Classical Tafsir Insight
+              </span>
+              <p className="leading-relaxed text-stone-700">
+                {ayahOfDay.tafsirSummary}
+              </p>
+            </div>
+          )}
 
           {/* Separation: Reflection Notice */}
           <div className="bg-amber-50/70 border border-amber-200/80 rounded-xl p-4 text-xs text-amber-950 space-y-1">
@@ -618,7 +642,67 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate, onOpenAyah, onOp
         </div>
       </section>
 
-      {/* 7. Latest Articles Preview */}
+      {/* 7. Inspiring Islamic Stories Showcase */}
+      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="flex flex-wrap items-center justify-between gap-4 mb-8">
+          <div>
+            <span className="text-xs uppercase font-bold tracking-widest text-amber-900 bg-amber-50 px-3 py-1 rounded-full border border-amber-200">
+              {language === 'ur' ? 'اسلامی واقعات و قصص' : 'Stories of Prophets & Sahabah'}
+            </span>
+            <h2 className="font-cinzel text-2xl sm:text-3xl font-bold text-stone-900 mt-2">
+              {language === 'ur' ? 'ایمان افروز اسلامی واقعات' : 'Inspiring Islamic Stories & Lessons'}
+            </h2>
+            <p className="text-stone-500 text-xs sm:text-sm mt-1">
+              Authentic narratives from the Qur'an, Prophetic Seerah, and Sahih Hadith with moral lessons in English and Urdu.
+            </p>
+          </div>
+
+          <button
+            onClick={() => onNavigate('stories')}
+            className="text-xs sm:text-sm font-semibold text-emerald-800 hover:text-emerald-700 flex items-center space-x-1"
+          >
+            <span>Explore All {stories.length} Stories</span>
+            <ArrowRight className="w-4 h-4" />
+          </button>
+        </div>
+
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+          {stories.slice(0, 3).map((story) => (
+            <div
+              key={story.id}
+              onClick={() => onNavigate(`story-${story.slug}`)}
+              className="bg-white rounded-2xl p-6 border border-stone-200 hover:border-emerald-600/50 hover:shadow-md transition cursor-pointer group flex flex-col justify-between"
+            >
+              <div>
+                <div className="flex items-center justify-between text-xs text-stone-500 mb-3">
+                  <span className="font-semibold text-emerald-900 bg-emerald-50 px-2.5 py-0.5 rounded-full border border-emerald-200">
+                    {story.category}
+                  </span>
+                  <span className="flex items-center space-x-1 text-stone-400">
+                    <Clock className="w-3 h-3" />
+                    <span>{story.readTime}</span>
+                  </span>
+                </div>
+
+                <h3 className="font-bold text-stone-900 text-lg group-hover:text-emerald-900 transition leading-snug">
+                  {language === 'ur' ? story.titleUrdu : story.title}
+                </h3>
+
+                <p className="text-stone-600 text-xs sm:text-sm mt-2 line-clamp-3 leading-relaxed">
+                  {language === 'ur' ? story.summaryUrdu : story.summary}
+                </p>
+              </div>
+
+              <div className="pt-4 mt-4 border-t border-stone-100 flex items-center justify-between text-xs font-semibold text-emerald-800">
+                <span>Read Full Story</span>
+                <ChevronRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
+              </div>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      {/* 8. Latest Articles Preview */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex flex-wrap items-center justify-between gap-4 mb-8">
           <div>
@@ -634,13 +718,13 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate, onOpenAyah, onOp
             onClick={() => onNavigate('articles')}
             className="text-xs sm:text-sm font-semibold text-emerald-800 hover:text-emerald-700 flex items-center space-x-1"
           >
-            <span>All Articles</span>
+            <span>All {articles.length} Articles</span>
             <ArrowRight className="w-4 h-4" />
           </button>
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-          {articles.slice(0, 2).map((art) => (
+          {articles.slice(0, 4).map((art) => (
             <div
               key={art.id}
               onClick={() => onNavigate(`article-${art.slug}`)}
@@ -659,11 +743,11 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate, onOpenAyah, onOp
                 </div>
 
                 <h3 className="font-bold text-stone-900 text-lg group-hover:text-emerald-900 transition leading-snug">
-                  {art.title}
+                  {language === 'ur' && art.titleUrdu ? art.titleUrdu : art.title}
                 </h3>
 
                 <p className="text-stone-600 text-xs sm:text-sm mt-2 line-clamp-3 leading-relaxed">
-                  {art.summary}
+                  {language === 'ur' && art.excerptUrdu ? art.excerptUrdu : art.summary}
                 </p>
               </div>
 

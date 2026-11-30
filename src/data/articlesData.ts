@@ -792,6 +792,333 @@ Sadaqah is never limited to millionaires. Sharing knowledge, forgiving a debt, f
     relatedVerses: ['Surah Al-Baqarah 2:261', 'Surah Saba 34:39', 'Surah Al-Munafiqun 63:10'],
     published: true,
     featured: true
+  },
+  {
+    id: 'art-jumuah-forgotten-sunnahs',
+    title: 'Friday (Jumu\'ah): The Master of Days and Its Forgotten Prophetic Sunnahs',
+    titleUrdu: 'جمعۃ المبارک: دنوں کا سردار اور اس کی مسنون و مستحب عبادات',
+    slug: 'jumuah-best-day-and-forgotten-sunnahs',
+    excerpt: 'Discover why the Prophet ﷺ called Friday the finest day the sun rises upon, and how observing Surah Al-Kahf, Salawat, and the hidden hour transforms your entire week.',
+    excerptUrdu: 'جمعہ کے دن کی فضیلت، سورۃ الکہف کی تلاوت، کثرتِ درود اور قبولیتِ دعا کی خاص گھڑی کے روحانی اسرار۔',
+    category: 'Salah & Worship',
+    readTime: '7 min read',
+    publishedAt: '2026-11-05',
+    author: 'Learn Islam Daily Editorial',
+    content: `
+### The Weekly Spiritual Reset
+In a calendar overwhelmed by deadlines and fatigue, Allah gifted the Muslim Ummah a sacred weekly sanctuary: **Yawm al-Jumu'ah**. The Prophet Muhammad ﷺ proclaimed: **"The best day on which the sun has risen is Friday; on it Adam was created, on it he was admitted to Paradise, and on it he was expelled therefrom"** *(Sahih Muslim 854)*.
+
+Jumu'ah is more than attending a midday sermon in haste; it is designed to recalibrate your week around Allah.
+
+### Five Essential Sunnahs of Friday
+1. **Ghusl, Clean Attire, and Scent:** Bathing thoroughly before Jumu'ah, wearing clean modest clothes, and applying pleasant scent honor the sacred gathering of believers and angels.
+2. **Arriving Early to the Mosque:** The Prophet ﷺ compared early arrivals at the mosque to offering priceless sacrifices—first a camel, then a cow, then a ram—until the Imam ascends the pulpit, at which point the angels close their scrolls and sit to listen to the reminder *(Sahih al-Bukhari 881)*.
+3. **Reciting Surah Al-Kahf:** Whoever recites Surah Al-Kahf on Friday will have a radiant spiritual light (*Nur*) illuminating them between that Friday and the next *(Al-Mustadrak by Al-Hakim, graded Sahih)*. Its four stories—the Cave, the Two Gardens, Musa & Al-Khidr, and Dhul-Qarnayn—protect the mind against trials of faith, wealth, knowledge, and power.
+4. **Abundant Salawat Upon the Prophet ﷺ:** Sending peace and blessings upon Muhammad ﷺ on Friday reaches him directly and elevates your spiritual rank tenfold for every single blessing sent *(Sunan Abi Dawud 1047)*.
+5. **Seeking the Hidden Hour of Answered Du'a:** There is a fleeting hour on Friday in which no standing Muslim asks Allah for goodness except that He grants it—most scholars identify the final hour before Maghrib sunset as the strongest window!
+    `,
+    keyTakeaways: [
+      'Reciting Surah Al-Kahf every Friday illuminates your spiritual vision throughout the week.',
+      'Arrive early for Jumu\'ah prayer before the Imam climbs the minbar so angels record your arrival.',
+      'Dedicate the final quiet hour before Maghrib on Friday to heartfelt, unhurried Du\'a.'
+    ],
+    relatedVerses: ['Surah Al-Jumu\'ah 62:9-11', 'Surah Al-Kahf 18:10', 'Surah Al-Ahzab 33:56'],
+    published: true,
+    featured: true
+  },
+  {
+    id: 'art-ninety-nine-names-anxiety',
+    title: 'Knowing Allah by His Beautiful Names: How Asma ul-Husna Heal the Restless Heart',
+    titleUrdu: 'اسماء الحسنیٰ کی معرفت: اللہ کے خوبصورت نام کس طرح بے چین دلوں کو سکون دیتے ہیں',
+    slug: 'asma-ul-husna-healing-the-anxious-heart',
+    excerpt: 'Why learning and calling upon Allah through His specific Names—Al-Wakeel, Al-Lateef, Al-Jabbār, and Al-Wadood—dissolves fear and builds unshakeable intimacy with the Creator.',
+    excerptUrdu: 'اللہ تعالیٰ کے صفاتی ناموں مثلاً الودود، اللطیف، الوکیل اور الجبار کو سمجھ کر پکارنے سے دل کا خوف اور مایوسی کیسے ختم ہوتی ہے۔',
+    category: 'Faith & Tawakkul',
+    readTime: '8 min read',
+    publishedAt: '2026-11-08',
+    author: 'Learn Islam Daily Editorial',
+    content: `
+### Calling Upon Him by His Names
+Allah commands in the Noble Qur'an: **"And to Allah belong the best names, so invoke Him by them"** *(Surah Al-A'raf 7:180)*. The Prophet ﷺ further promised: **"Allah has ninety-nine names, one hundred minus one; whoever enumerates them (memorizes, understands, and lives by them) will enter Paradise"** *(Sahih al-Bukhari 2736)*.
+
+Most spiritual anxiety stems not from our circumstances, but from projecting human limitations onto Allah. When you know *who* Allah truly is through His Beautiful Names (*Asma ul-Husna*), fear loses its grip.
+
+### Four Names for Difficult Seasons
+1. **Al-Jabbar (The Restorer / Mender of Broken Hearts):** Many assume *Al-Jabbar* only means "The Compeller". In classical Arabic, *jabr* literally refers to setting a fractured bone back together gently until it heals stronger than before! When heartbreak shatters your spirit, call upon *Al-Jabbar* to mend what people broke.
+2. **Al-Lateef (The Subtle, Most Gentle):** *Al-Lateef* works silently behind locked doors, orchestrating complex miracles through tiny coincidences so gently you barely notice until rescue arrives—just as He moved Prophet Yusuf from a pit to a throne.
+3. **Ar-Razzaq (The Continuous Provider):** Provision is not merely money; it includes restful sleep, loyal friends, mental clarity, peaceful homes, and faith itself. Your provision is written and sealed; your job is merely honorable effort.
+4. **Al-Ghaffar & Al-Afuww (The Repeatedly Forgiving & Effacer of Sins):** Even if you stumbled seventy times, *Al-Ghaffar* covers your shame, while *Al-Afuww* wipes the record so cleanly it is as if the sin never existed.
+    `,
+    keyTakeaways: [
+      'Match your Du\'a to Allah’s specific Name: ask Ar-Razzaq for sustenance, Ash-Shafi for healing, and Al-Hadi for guidance.',
+      'Al-Jabbar tenderly repairs broken hearts and fractured lives.',
+      'Knowing Allah’s Names cures hopelessness because you realize how vast His mercy and power are.'
+    ],
+    relatedVerses: ['Surah Al-A\'raf 7:180', 'Surah Al-Hashr 59:22-24', 'Surah Ash-Shura 42:19'],
+    published: true,
+    featured: true
+  },
+  {
+    id: 'art-time-management-five-prayers',
+    title: 'Barakah in Time: Structuring Your Day Around the Five Daily Prayers',
+    titleUrdu: 'وقت میں برکت: پانچ نمازوں کے گرد اپنے روزمرہ نظام الاوقات کی ترتیب',
+    slug: 'barakah-in-time-structuring-day-around-salah',
+    excerpt: 'Why modern hustle culture burns out the soul, and how organizing study, career, and family around Fajr, Dhuhr, Asr, Maghrib, and Isha restores deep focus and peace.',
+    excerptUrdu: 'جدید مصروف زندگی میں تھکن اور وقت کی کمی سے بچنے کے لیے فجر تا عشاء نمازوں کے مطابق وقت کی تنظیم کا نبوی اصول۔',
+    category: 'Salah & Worship',
+    readTime: '7 min read',
+    publishedAt: '2026-11-11',
+    author: 'Learn Islam Daily Editorial',
+    content: `
+### Replacing Hustle Anxiety With Sacred Rhythm
+Many believers complain: *"My day disappears before I accomplish anything meaningful!"* Modern apps promise productivity hacks while leaving the heart fragmented by notifications.
+
+Long before digital calendars existed, Islam established a timeless, natural circadian framework anchored around **five sacred checkpoints**: Fajr, Dhuhr, Asr, Maghrib, and Isha. Rather than squeezing Salah awkwardly into the leftover cracks between meetings, try reversing the equation: **schedule your meetings around your appointments with Allah**.
+
+### How the Five Prayers Organize a Productive Life
+- **Fajr to Sunrise (Deep Work & Qur'an):** The mind is sharp, distraction is silent, and the Prophet ﷺ supplicated specifically for Barakah in early morning labor. Studying, writing, or tackling your hardest task after Fajr accomplishes in two hours what afternoon fatigue drags over six.
+- **Dhuhr (The Midday Reset):** Stepping away from screens at solar zenith for Wudu and four quiet units resets posture, clears mental clutter, and reminds your ego who truly owns your career.
+- **Asr (Afternoon Completion & Transition):** Allah swears *"By time (Al-Asr), indeed mankind is in loss"* *(103:1–2)*. Asr signals the closing stretch of worldly work—time to wrap up tasks cleanly and prepare for evening family connection.
+- **Maghrib (Family, Reflection & Evening Adhkar):** Gathering at dusk restores warmth inside the home and anchors evening protection.
+- **Isha (Gratitude, Closure & Early Rest):** Ending the day in clean prayer allows you to sleep peacefully rather than scrolling late into midnight.
+    `,
+    keyTakeaways: [
+      'Do not fit Salah into leftover gaps; anchor your schedule directly around the five prayer times.',
+      'Use the serene window right after Fajr for deep learning, Qur\'an, and high-priority work.',
+      'Each prayer acts as a built-in mindfulness break that prevents modern digital burnout.'
+    ],
+    relatedVerses: ['Surah An-Nisa 4:103', 'Surah Al-Asr 103:1-3', 'Surah Al-Muzzammil 73:7-8'],
+    published: true
+  },
+  {
+    id: 'art-rights-of-neighbors-community',
+    title: 'The Forgotten Sunnah of Neighborly Kindness and Community Compassion',
+    titleUrdu: 'پڑوسیوں کے حقوق اور معاشرتی ہمدردی: اسلام کا خوبصورت سماجی نظام',
+    slug: 'rights-of-neighbors-and-community-compassion',
+    excerpt: 'Why Angel Jibril emphasized the rights of neighbors so frequently that the Prophet ﷺ thought they might be granted a share of inheritance—and how to revive neighborly warmth today.',
+    excerptUrdu: 'حضرت جبریل علیہ السلام کی پڑوسیوں کے بارے میں بار بار تاکید اور جدید شہری زندگی میں حسنِ سلوک کو زندہ کرنے کے عملی طریقے۔',
+    category: 'Character',
+    readTime: '6 min read',
+    publishedAt: '2026-11-14',
+    author: 'Learn Islam Daily Editorial',
+    content: `
+### Next Door to Paradise
+In high-rise apartments and busy suburbs today, families frequently live side by side for ten years without even learning one another's names. Yet in Islam, treating neighbors with kindness is not optional courtesy—it is an explicit measure of authentic faith.
+
+The Prophet Muhammad ﷺ declared: **"Jibril kept advising me regarding the neighbor until I thought he would make him an heir"** *(Sahih al-Bukhari 6014, Sahih Muslim 2625)*.
+
+In another powerful narration, the Prophet ﷺ swore three times by Allah: **"He does not truly believe—whose neighbor is not safe from his harm!"** *(Sahih al-Bukhari 6016)*.
+
+### Practical Ways to Revive Neighborly Excellence
+1. **Protect Peace and Privacy:** Never park blocking someone's driveway, keep late-night noise respectful, avoid gossiping about neighboring households, and shield their dignity.
+2. **Share Extra Food:** The Prophet ﷺ advised Abu Dharr (RA): *"When you cook broth, add extra water and share some with your neighbors"* *(Sahih Muslim 2625)*. Even a warm plate of dessert or dates breaks icy isolation.
+3. **Check on Elderly or Sick Neighbors:** Offering to pick up groceries during rain or checking in after surgery reflects genuine prophetic warmth—regardless of whether your neighbor is Muslim or of another faith, for all three categories of neighbors hold sacred rights in Islam.
+    `,
+    keyTakeaways: [
+      'A person’s faith is incomplete if their neighbor feels unsafe or distressed by their conduct.',
+      'All neighbors—relatives, fellow Muslims, and non-Muslim neighbors—carry inviolable Islamic rights.',
+      'Small gestures like sharing food, smiling warmly, and offering help transform cold neighborhoods into caring communities.'
+    ],
+    relatedVerses: ['Surah An-Nisa 4:36', 'Surah Al-Ma\'un 107:1-7', 'Surah Al-Hujurat 49:10'],
+    published: true
+  },
+  {
+    id: 'art-etiquettes-seeking-knowledge',
+    title: 'Adab Before Ilm: Classical Etiquettes of Seeking Sacred Knowledge in the Digital Age',
+    titleUrdu: 'علم سے پہلے ادب: ڈیجیٹل دور میں دینی علم حاصل کرنے کے آداب',
+    slug: 'etiquettes-of-seeking-sacred-knowledge',
+    excerpt: 'With thousands of lectures available on phones today, why classical scholars insisted that humility, verification, and acting upon what you learn matter more than memorizing clips.',
+    excerptUrdu: 'انٹرنیٹ اور سوشل میڈیا کے دور میں محض معلومات جمع کرنے کے بجائے باادب طالب علم بننے اور علم پر عمل کرنے کی اہمیت۔',
+    category: 'Faith & Tawakkul',
+    readTime: '8 min read',
+    publishedAt: '2026-11-17',
+    author: 'Learn Islam Daily Editorial',
+    content: `
+### Information Is Not Transformation
+Never before in human history has Islamic information been so easily accessible—and yet never before has superficial arrogance been so tempting. A person watches two short video clips and begins arguing online with centuries-old jurisprudence!
+
+Early Islamic scholars memorized a golden maxim before opening a single book: **"Adab (character and humility) precedes Ilm (knowledge)."** Imam Malik's mother famously dressed her young son in scholarly robes and instructed him: *"Go to Rabi'ah and learn his manners before you learn his knowledge!"*
+
+### Four Timeless Pillars for Every Learner
+1. **Sincerity Over Debate:** The Prophet ﷺ warned against seeking knowledge merely to boast before scholars or win arguments against fools *(Jami' at-Tirmidhi 2654)*. Learn to heal your own heart and worship Allah properly first.
+2. **Verify Sources Carefully:** Just as Imam Ibn Sirin taught: *"This knowledge is religion, so look closely at whom you take your religion from."* Always trace claims back to verified Qur'anic verses, authentic Hadith collections, and grounded scholarship rather than anonymous social-media graphics.
+3. **Practice Before Preaching:** Even a single verified verse or Sunnah put steadily into practice brings immense light, whereas unapplied information merely becomes evidence against the soul.
+4. **Say "I Do Not Know":** When asked forty questions, Imam Malik famously answered thirty-six with *"La adri"* (I do not know). Humility protects the community from reckless misinformation.
+    `,
+    keyTakeaways: [
+      'True Islamic knowledge softens the heart and increases humility rather than feeding online pride.',
+      'Always verify religious quotes and narrations against authentic primary sources.',
+      'Acting consistently upon one learned Sunnah outweighs memorizing a hundred unpracticed facts.'
+    ],
+    relatedVerses: ['Surah Ta-Ha 20:114', 'Surah Al-Mujadila 58:11', 'Surah Fatir 35:28'],
+    published: true
+  },
+  {
+    id: 'art-noble-women-islamic-history',
+    title: 'Guardians of Faith and Scholarship: Inspiring Women in the Golden Era of Islam',
+    titleUrdu: 'عہدِ نبوی اور تاریخِ اسلام کی عظیم خواتین: علم، سخاوت اور استقامت کی روشن مثالیں',
+    slug: 'inspiring-women-scholars-and-pillars-of-early-islam',
+    excerpt: 'Remembering the towering contributions of Khadijah (RA), Aisha (RA), Umm Salamah (RA), and Fatima al-Fihri in preserving revelation, mentoring scholars, and serving the Ummah.',
+    excerptUrdu: 'حضرت خدیجہ، حضرت عائشہ، حضرت ام سلمہ اور فاطمہ الفہریہ کی دینی خدمات، فقہ و حدیث میں مہارت اور علمی قیادت کا تعارف۔',
+    category: 'Character',
+    readTime: '8 min read',
+    publishedAt: '2026-11-20',
+    author: 'Learn Islam Daily Editorial',
+    content: `
+### Honored Voices in Revelation and Scholarship
+Long before modern discussions on women's education, the Qur'an and Sunnah established that women stand as full spiritual, intellectual, and moral partners in building righteous civilization: *"The believing men and believing women are allies of one another. They enjoin what is right and forbid what is wrong"* *(Surah At-Tawbah 9:71)*.
+
+### Shining Pillars Across Generations
+- **Khadijah bint Khuwaylid (RA):** A shrewd, dignified merchant who became the very first believer, comforting the Prophet ﷺ in Cave Hira and investing her wealth to sustain the persecuted Makkan community.
+- **Aisha bint Abi Bakr (RA):** One of the four foremost scholars of Islam overall. Senior Companions consulted her regularly on intricate matters of Qur'anic interpretation, inheritance law, medicine, and Prophetic Hadith—transmitting over 2,200 narrations! Imam al-Zuhri noted that if Aisha's knowledge were weighed against all other scholars of her era, hers would outweigh them.
+- **Umm Salamah (RA):** Whose calm strategic counsel at the Treaty of Hudaybiyyah helped resolve one of the tensest crises in the Prophet's mission—demonstrating that wise female insight shaped major historic turning points.
+- **Fatima al-Fihri (Rahimahallah):** Who in 859 CE dedicated her entire inheritance to founding **Al-Qarawiyyin** in Fez, Morocco—recognized by UNESCO as the oldest continually operating university in the world!
+
+### Reclaiming Confidence and Dignity
+Muslim women today inherit a rich legacy of intellectual depth, fearless charity, and spiritual leadership—rooted firmly in modesty and devotion to Allah.
+    `,
+    keyTakeaways: [
+      'Aisha (RA) transmitted over 2,200 Hadiths and served as a senior jurist consulted by leading Companions.',
+      'Women in Islamic history founded enduring universities, hospitals, and scholarly chains of Hadith.',
+      'Believing men and women are spiritual allies (Awliya) responsible together for goodness on earth.'
+    ],
+    relatedVerses: ['Surah At-Tawbah 9:71', 'Surah Al-Ahzab 33:35', 'Surah An-Nahl 16:97'],
+    published: true
+  },
+  {
+    id: 'art-shukr-transformative-secret',
+    title: 'The Transformative Alchemy of Gratitude (Shukr): Multiplying Peace in Any Circumstance',
+    titleUrdu: 'شکرِ الٰہی کی کیمیا: ہر حال میں نعمتوں اور قلبی سکون میں اضافے کا راز',
+    slug: 'transformative-secret-of-gratitude-shukr',
+    excerpt: 'Why genuine Shukr goes far beyond saying "Alhamdulillah" casually, and how practicing gratitude with the heart, tongue, and limbs unlocks Allah’s promised increase.',
+    excerptUrdu: 'حقیقی شکر صرف زبان سے الحمدللہ کہنے کا نام نہیں بلکہ دل سے قدر کرنے اور اعضاء سے اللہ کی اطاعت کرنے کا نام ہے، جو نعمتوں میں اضافے کی الٰہی ضمانت ہے۔',
+    category: 'Faith & Tawakkul',
+    readTime: '7 min read',
+    publishedAt: '2026-11-22',
+    author: 'Learn Islam Daily Editorial',
+    content: `
+### A Binding Divine Promise
+Few promises in scripture are phrased with greater emphasis than Allah’s declaration in Surah Ibrahim: **"If you are grateful, I will surely increase you [in favor]"** *(14:7)*.
+
+Notice Allah did not restrict what He increases! When you are grateful for health, He increases vitality or spiritual strength; when grateful for modest income, He expands Barakah so little stretches astonishingly far; when grateful for peace, He deepens tranquility inside your chest.
+
+### The Three Dimensions of Authentic Shukr
+Classical scholars like Ibn al-Qayyim explained that true gratitude rests on three pillars:
+1. **Gratitude of the Heart:** Deeply recognizing that every good thing you possess—from eyesight to shelter—originates purely from Allah's undeserved generosity, never your own cleverness alone.
+2. **Gratitude of the Tongue:** Speaking praise aloud (*Alhamdulillah*), thanking people who serve as Allah’s instruments (*"Whoever does not thank people has not thanked Allah"* — Tirmidhi 1954), and avoiding bitter complaining.
+3. **Gratitude of the Limbs:** Using each blessing in obedience to the Giver! True gratitude for your eyes is lowering your gaze and reading Qur'an; true gratitude for wealth is giving Zakat and charity; true gratitude for youth is serving family and praying on time.
+
+### A Practical Evening Gratitude Habit
+Before sleeping tonight, name **three ordinary blessings** you relied on today without thinking—clean tap water, functioning lungs, a loving text message, a safe pillow—and praise Allah consciously for each one.
+    `,
+    keyTakeaways: [
+      'Allah guaranteed in Surah Ibrahim 14:7 that sincere gratitude always brings expansion in favor.',
+      'True Shukr combines humble recognition in the heart, praise on the tongue, and righteous use of blessings.',
+      'Looking at those who have less in worldly comforts protects the heart from envy and strengthens Shukr.'
+    ],
+    relatedVerses: ['Surah Ibrahim 14:7', 'Surah An-Nahl 16:18', 'Surah Luqman 31:12'],
+    published: true
+  },
+  {
+    id: 'art-steadfastness-times-of-fitnah',
+    title: 'Holding Onto Burning Coals: Staying Grounded in Faith Amid Modern Confusion (Fitnah)',
+    titleUrdu: 'فتنوں کے دور میں استقامت: جدید دور کے شکوک و شبہات میں ایمان کی حفاظت',
+    slug: 'steadfastness-amid-modern-fitnah-and-confusion',
+    excerpt: 'Prophetic guidance on protecting your heart when misinformation, endless outrage, materialism, and spiritual doubt sweep through modern life.',
+    excerptUrdu: 'موجودہ دور کے ذہنی انتشار، سوشل میڈیا کے فتنوں اور مادہ پرستی کے ماحول میں ایمان اور دل کے سکون کو بچانے کی نبوی تدابیر۔',
+    category: 'Patience',
+    readTime: '8 min read',
+    publishedAt: '2026-11-24',
+    author: 'Learn Islam Daily Editorial',
+    content: `
+### Navigating Spiritual Storms
+The Prophet Muhammad ﷺ explicitly foretold eras when holding firmly onto one’s religion would feel like **"holding onto a burning ember"** *(Jami' at-Tirmidhi 2260)*. Today, constant outrage algorithms, relentless comparisons, tempting distractions, and ideological confusion bombard believers from pocket screens twenty-four hours a day.
+
+Yet the Prophet ﷺ did not share these prophecies to make us passive or hopeless—he gave us clear anchors to survive and thrive!
+
+### Four Anchors During Confusing Times
+1. **Worship in Times of Turmoil:** The Prophet ﷺ taught: **"Worship during times of widespread turmoil (Harj) is like migrating to me"** *(Sahih Muslim 2948)*. While headlines chase panic, calmly guarding your five prayers, morning Qur'an, and charity places your soul inside a spiritual fortress.
+2. **Guard What Enters Your Eyes and Ears:** A heart resembles a sponge; whatever media you soak in for three hours daily eventually dictates your anxiety and values. Curate your digital diet with ruthless care.
+3. **Never Neglect Righteous Companionship:** Coal burns brightly inside a fire pit, yet cools instantly when dragged alone onto cold floor tiles. Stay closely connected to uplifting friends, family, and local mosque gatherings.
+4. **Return to Clear Qur'anic Basics:** When complex online debates overwhelm you, return straight to the foundational pillars: Tawheed, Salah, honoring parents, honesty in wealth, and mercy toward creation.
+    `,
+    keyTakeaways: [
+      'Worshipping calmly during chaotic eras carries the immense spiritual reward of Hijrah to the Prophet ﷺ.',
+      'Protect your heart by filtering daily screen consumption and refusing pointless online arguments.',
+      'Community—good friends and regular mosque attendance—is vital insulation against isolation and doubt.'
+    ],
+    relatedVerses: ['Surah Al-Kahf 18:28', 'Surah Al-\'Asr 103:1-3', 'Surah Yunus 10:109'],
+    published: true
+  },
+  {
+    id: 'art-adab-of-disagreement',
+    title: 'Unity Without Uniformity: The Noble Islamic Etiquette of Disagreement (Adab al-Ikhtilaf)',
+    titleUrdu: 'اختلافِ رائے کا اسلامی ادب: فقہی مسائل میں وسعتِ قلبی اور اتحادِ امت',
+    slug: 'islamic-etiquette-of-disagreement-adab-al-ikhtilaf',
+    excerpt: 'How classical Imams like Abu Hanifah, Malik, Al-Shafi\'i, and Ahmad ibn Hanbal differed on scholarly details while praying behind one another with deep mutual love.',
+    excerptUrdu: 'ائمہ کرام اور اسلاف کا علمی اختلافات کے باوجود ایک دوسرے کا احترام کرنا اور دلوں کو جوڑے رکھنا ہمارے لیے بہترین نمونہ ہے۔',
+    category: 'Character',
+    readTime: '7 min read',
+    publishedAt: '2026-11-26',
+    author: 'Learn Islam Daily Editorial',
+    content: `
+### Differing Without Dividing
+One of the tragic realities in modern Muslim communities is witnessing believers sever family ties or insult fellow worshippers in the mosque over secondary jurisprudential details—while major shared foundations go neglected.
+
+Contrast this harshness with the luminous humility of Islam’s greatest classical Imams!
+
+### How the Great Imams Modeled Respect
+- **Imam Al-Shafi'i & Imam Abu Hanifah:** Although Imam Al-Shafi'i disagreed with certain rulings of the Hanafi school, when visiting the tomb of Abu Hanifah in Baghdad, he famously led Fajr prayer without reciting *Qunut* out of deep reverence for the scholar of that land!
+- **Imam Malik & Yunus al-Sadafi:** After a sharp scholarly debate, Imam Al-Shafi'i took Yunus’s hand and said warmly: *"O Abu Musa, can we not remain brothers even if we disagree on an issue?"*
+- **The Companions at Banu Qurayzah:** When the Prophet ﷺ told his Companions not to pray Asr until reaching Banu Qurayzah, one group prayed along the road recognizing his intent was speed, while another waited until arrival taking his words literally. When informed, the Prophet ﷺ **approved of both groups** without rebuking either *(Sahih al-Bukhari 946)*!
+
+### Preserving Brotherhood Above Minor Debates
+1. Distinguish clearly between **fixed fundamentals** (creed, the five pillars, unambiguous prohibitions) and **legitimate scholarly differences** in secondary matters.
+2. Assume the best intention (*Husn al-Dhann*) of your fellow Muslim practicing a valid scholarly opinion.
+3. Never sacrifice kindness, mosque unity, or family warmth on the altar of winning an argument.
+    `,
+    keyTakeaways: [
+      'Even the Companions differed on understanding certain instructions, and the Prophet ﷺ gently accommodated both.',
+      'Great Imams disagreed firmly in legal reasoning yet defended one another’s honor with love.',
+      'Brotherhood and mercy outweigh winning secondary debates.'
+    ],
+    relatedVerses: ['Surah Ali \'Imran 3:103', 'Surah Al-Anfal 8:46', 'Surah Al-Hujurat 49:10'],
+    published: true
+  },
+  {
+    id: 'art-ramadan-spirit-year-round',
+    title: 'Living Ramadan Year-Round: Keeping the Light of Taqwa Alive After Eid',
+    titleUrdu: 'رمضان کے بعد بھی ایمانی تازگی: سال بھر تقویٰ اور عبادت کا تسلسل برقرار رکھنے کا طریقہ',
+    slug: 'keeping-the-spirit-of-ramadan-alive-year-round',
+    excerpt: 'Why scholars describe true acceptance of Ramadan not by tears shed on the 27th night, but by consistent small habits carried faithfully across the remaining eleven months.',
+    excerptUrdu: 'نیکی کے قبول ہونے کی علامت یہ ہے کہ رمضان کے بعد بھی قرآن سے تعلق، تہجد یا نوافل اور زبان کی حفاظت کا سلسلہ جاری رہے۔',
+    category: 'Qur\'an Reflections',
+    readTime: '6 min read',
+    publishedAt: '2026-11-28',
+    author: 'Learn Islam Daily Editorial',
+    content: `
+### The Lord of Ramadan Is the Lord of Every Month
+During Ramadan, mosques overflow, Qur'ans stay open on nightstands, charity flows abundantly, and tongues guard themselves against harsh speech. Yet days after Eid, many feel a sudden spiritual crash—wondering where that luminous energy vanished.
+
+Classical scholar Bishr al-Hafi gave a blunt, memorable reminder to seasonal worshippers: **"How wretched are people who only recognize Allah during Ramadan! Surely the righteous servant worships and fears Allah throughout the entire year."**
+
+### Why Small Consistent Deeds Win
+When asked which deeds are most beloved to Allah, the Prophet Muhammad ﷺ answered: **"Those done consistently, even if they are small"** *(Sahih al-Bukhari 6464)*. It is far better to read half a page of Qur'an with reflection *every single morning* for 365 days than to speed-read an entire Juz for twenty nights and leave the Mushaf dusty on a shelf for eleven months!
+
+### Five Carry-Over Habits From Ramadan
+1. **Ten Daily Verses of Qur'an:** Pair one page of Arabic recitation with verified English or Urdu translation every morning before opening social media.
+2. **Guard the Two Sunnahs Before Fajr & Witr Before Sleep:** These bookend your twenty-four hours in quiet devotion.
+3. **Six Days of Shawwal & Periodic Voluntary Fasts:** Keep the discipline of fasting alive monthly on Mondays, Thursdays, or the White Days.
+4. **Automate Monthly Charity:** Even a tiny recurring sum keeps your wealth purified year-round.
+5. **Maintain the Dua for Acceptance:** Say daily: *"Rabbana taqabbal minna, innaka Antas-Sami'ul-'Alim"* (Our Lord, accept from us!).
+    `,
+    keyTakeaways: [
+      'A sign of an accepted good deed is that it leads to further steady goodness afterward.',
+      'Prioritize small, sustainable daily habits over intense burnout bursts.',
+      'Keep a daily relationship with the Qur\'an—even just ten reflected verses—every single morning.'
+    ],
+    relatedVerses: ['Surah Al-Hijr 15:99', 'Surah Al-Baqarah 2:183', 'Surah Ash-Sharh 94:7-8'],
+    published: true
   }
 ];
 
@@ -803,4 +1130,6 @@ export const VERIFIED_15_ARTICLES: ArticleItem[] = RAW_VERIFIED_15_ARTICLES.map(
 }));
 
 export const VERIFIED_20_ARTICLES = VERIFIED_15_ARTICLES;
+export const VERIFIED_30_ARTICLES = VERIFIED_15_ARTICLES;
+
 
